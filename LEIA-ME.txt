@@ -1,0 +1,23 @@
+SISTEMA DE JOGADORES DE BASQUETE (C# Windows Forms + SQLite)
+
+COMO RODAR
+1. Extraia o .zip.
+2. Abra o arquivo "Projeto Final.slnx" no Visual Studio.
+3. Na primeira vez, deixe o computador conectado à internet: o Visual Studio
+   baixa sozinho o pacote do banco (Microsoft.Data.Sqlite).
+4. Aperte F5.
+
+O banco "basquete.db" é criado automaticamente na pasta bin\Debug\net10.0-windows.
+
+COMO USAR
+- Cadastrar: preencha os campos e clique em "Cadastrar".
+- Buscar: digite parte do nome ou do time e clique em "Buscar".
+- Alterar: clique no jogador na tabela, mude os dados e clique em "Alterar".
+- Excluir: clique no jogador na tabela e clique em "Excluir".
+
+ARQUIVOS
+- Form1.cs ............ o que cada botão faz
+- Form1.Designer.cs ... visual da tela
+- Banco.cs ............ comandos SQL (INSERT, SELECT, UPDATE, DELETE)
+- Jogador.cs .......... dados do jogador
+- Program.cs .......... início do programa
