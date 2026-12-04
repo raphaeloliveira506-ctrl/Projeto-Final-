@@ -3,10 +3,16 @@ namespace ProjetoFinal
     // Representa um jogador de basquete
     public class Jogador
     {
-        public int Id { get; set; }
-        public string Nome { get; set; }
-        public int Idade { get; set; }
-        public string Time { get; set; }
-        public int Camisa { get; set; }
+        private int id;
+        private string nome;
+        private int idade;
+        private string time;
+        private int camisa;
+
+        public int Id { get => id; set => id = value; }
+        public string Nome { get => nome; set => nome = value; }
+        public int Idade { get => idade; set => idade = value; }
+        public string Time { get => time; set => time = value; }
+        public int Camisa { get => camisa; set => camisa = value; }
     }
 }

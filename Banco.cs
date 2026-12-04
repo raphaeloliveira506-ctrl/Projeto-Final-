@@ -5,10 +5,10 @@ using Microsoft.Data.Sqlite;
 
 namespace ProjetoFinal
 {
-    // Toda a comunicação com o banco de dados fica nesta classe
+    //  comunicação  banco  classe
     public static class Banco
     {
-        // O arquivo do banco fica na mesma pasta do programa (.exe)
+        //  banco  programa (.exe)
         private static readonly string Conexao =
             "Data Source=" + Path.Combine(AppContext.BaseDirectory, "basquete.db");
 
@@ -19,7 +19,7 @@ namespace ProjetoFinal
             return conexao;
         }
 
-        // Cria a tabela na primeira vez que o programa é aberto
+        // Cria  tabela  aberto
         public static void CriarTabela()
         {
             using var conexao = Abrir();
@@ -67,7 +67,7 @@ namespace ProjetoFinal
             comando.ExecuteNonQuery();
         }
 
-        // Busca por parte do nome ou do time. Texto vazio traz todos.
+        // Busca nome  time
         public static List<Jogador> Buscar(string texto)
         {
             var lista = new List<Jogador>();
@@ -96,7 +96,7 @@ namespace ProjetoFinal
             return lista;
         }
 
-        // Os parâmetros evitam erros com aspas e ataques de SQL Injection
+        // ataques  SQL Injection
         private static void AdicionarParametros(SqliteCommand comando, Jogador jogador)
         {
             comando.Parameters.AddWithValue("$nome", jogador.Nome);

@@ -1,7 +1,4 @@
--- =============================================
---  SISTEMA DE JOGADORES DE BASQUETE - MySQL
---  Execute este arquivo no MySQL Workbench
--- =============================================
+
 
 CREATE DATABASE IF NOT EXISTS basquete
     CHARACTER SET utf8mb4;
@@ -16,7 +13,7 @@ CREATE TABLE IF NOT EXISTS Jogadores (
     Camisa INT          NOT NULL
 );
 
--- Jogadores de exemplo (se executar o script de novo, eles se repetem)
+-- Jogadores de exemplo 
 INSERT INTO Jogadores (Nome, Idade, `Time`, Camisa) VALUES
     ('Carlos Silva',   22, 'Tigres', 10),
     ('Rafael Souza',   25, 'Falcões', 23),
@@ -24,19 +21,16 @@ INSERT INTO Jogadores (Nome, Idade, `Time`, Camisa) VALUES
 
 SELECT * FROM Jogadores;
 
--- ---------------------------------------------
--- Comandos que o sistema usa (apenas exemplos,
--- estão comentados para não executar sozinhos)
--- ---------------------------------------------
+
 
 -- Cadastrar:
--- INSERT INTO Jogadores (Nome, Idade, `Time`, Camisa) VALUES ('Lucas Lima', 21, 'Falcões', 5);
+-- INSERT INTO Jogadores
 
 -- Buscar:
--- SELECT * FROM Jogadores WHERE Nome LIKE '%Carlos%' OR `Time` LIKE '%Carlos%';
+-- SELECT FROM Jogadores
 
 -- Alterar:
--- UPDATE Jogadores SET Idade = 23, Camisa = 11 WHERE Id = 1;
+-- UPDATE Jogadores SET
 
 -- Excluir:
--- DELETE FROM Jogadores WHERE Id = 1;
+-- DELETE FROM Jogadores 
